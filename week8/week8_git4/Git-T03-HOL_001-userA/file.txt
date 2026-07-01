@@ -1,0 +1,6 @@
+<<<<<<< HEAD
+Line 1:changed-by-userA
+=======
+Line 1:changed-by-userB and original
+
+>>>>>>> origin/main
